@@ -94,7 +94,7 @@ sysinfo.txt
 
 # NuGet
 *.nupkg
-packages/
+# Note: Don't use "packages/" here as it would also ignore Unity's Packages/ folder
 
 # Covers JetBrains IDEs
 *.iml
