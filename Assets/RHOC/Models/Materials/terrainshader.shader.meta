@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: bb489679d3ac1804c9cbcfcc5471b090
+timeCreated: 1439120543
+licenseType: Store
+ShaderImporter:
+  defaultTextures: []
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/terrainshader.shader
+  uploadId: 760919

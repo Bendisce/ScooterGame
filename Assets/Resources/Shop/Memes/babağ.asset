@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: "baba\u011F"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: "meme_baba\u011F"
+  itemName: "baba\u011F"
+  description: "Makas at\u0131nca 'baba\u011F' meme'i ekranda belirir!"
+  icon: {fileID: 21300000, guid: 50925687c5b11e94da05ac26e0b1c5fa, type: 3}
+  itemType: 14
+  price: 2000
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 8300000, guid: 295e8dfb0dcedd64ba3aea1fddba515e, type: 3}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 0}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 11400000, guid: 67ea3aee204d00743affeb2df2e7840e, type: 2}

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 87f25141e5264a045979078078d81bee
+timeCreated: 1439129383
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Materials/Blue Halo.mat
+  uploadId: 760919

@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: "Kimse g\xF6rmeden aman aman \U0001F604 ke\u015Ffetteyiz ke\u015Ffet"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: "meme_kimse_g\xF6rmeden_aman_aman_\U0001F604_ke\u015Ffetteyiz_ke\u015Ffet"
+  itemName: "Kimse g\xF6rmeden aman aman \U0001F604 ke\u015Ffetteyiz ke\u015Ffet"
+  description: "Makas at\u0131nca 'Kimse g\xF6rmeden aman aman \U0001F604 ke\u015Ffetteyiz
+    ke\u015Ffet' meme'i ekranda belirir!"
+  icon: {fileID: 21300000, guid: f7ae99059dfcf43459d6b1ef0dbcd52e, type: 3}
+  itemType: 14
+  price: 3000
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 8300000, guid: e1f38e289c93baf42b0f442266fd3147, type: 3}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 0}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 11400000, guid: 6380447da4839344f9e46029cb4007da, type: 2}

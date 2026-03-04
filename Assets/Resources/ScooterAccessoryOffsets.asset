@@ -1,0 +1,105 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 57792d5a8cb40134e846add2a804a324, type: 3}
+  m_Name: ScooterAccessoryOffsets
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ScooterAccessoryOffsets
+  scooterOffsets:
+  - scooterName: SuperMotors_2_
+    slotOffsets:
+    - slot: 1
+      positionOffset: {x: 0.41132212, y: -1.5199709, z: -0.000007390976}
+      rotationOffset: {x: 0, y: 0, z: 0}
+      scaleMultiplier: {x: 1.72, y: 1.72, z: 1.72}
+    - slot: 2
+      positionOffset: {x: 0.010000073, y: -0.3942672, z: -0.30166745}
+      rotationOffset: {x: 15, y: 0, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 3
+      positionOffset: {x: 0.000019311905, y: -3.6205935, z: 31.34424}
+      rotationOffset: {x: 15, y: 225, z: 30}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 4
+      positionOffset: {x: 18.183197, y: 3.941225, z: 24.888447}
+      rotationOffset: {x: -30, y: 0, z: -90}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+  - scooterName: SuperMotors_8_
+    slotOffsets:
+    - slot: 1
+      positionOffset: {x: 0.0000009536743, y: 4.202141, z: 0.000010251999}
+      rotationOffset: {x: 0, y: 0, z: 0}
+      scaleMultiplier: {x: 1.47, y: 1.47, z: 1.47}
+    - slot: 2
+      positionOffset: {x: -0.09893355, y: -0.57146525, z: -0.18495551}
+      rotationOffset: {x: -8, y: 0, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 3
+      positionOffset: {x: -8.718701, y: -40.6174, z: 16.633362}
+      rotationOffset: {x: 0, y: 215, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 4
+      positionOffset: {x: 23.8738, y: 27.243282, z: 5.1654086}
+      rotationOffset: {x: 0, y: 520, z: 90}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+  - scooterName: SuperMotors_9_
+    slotOffsets:
+    - slot: 1
+      positionOffset: {x: 0.00000083446474, y: -0.769083, z: -2.8396652}
+      rotationOffset: {x: -25, y: 0, z: 0}
+      scaleMultiplier: {x: 1.52, y: 1.52, z: 1.52}
+    - slot: 2
+      positionOffset: {x: 0.010000005, y: -0.41507432, z: -0.117474146}
+      rotationOffset: {x: 0, y: 0, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 3
+      positionOffset: {x: 4.643152, y: -28.510876, z: 37.548702}
+      rotationOffset: {x: 0, y: -135, z: 30}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 4
+      positionOffset: {x: 0.000028371811, y: 2.3479836, z: 1.4436778}
+      rotationOffset: {x: 0, y: 0, z: -60}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+  - scooterName: C125 - MM
+    slotOffsets:
+    - slot: 1
+      positionOffset: {x: 0.0000014305117, y: -3.5281734, z: -2.7184083}
+      rotationOffset: {x: -20, y: 0, z: 0}
+      scaleMultiplier: {x: 1.37, y: 1.37, z: 1.37}
+    - slot: 2
+      positionOffset: {x: 0.010000588, y: -0.45145768, z: -0.022400767}
+      rotationOffset: {x: -10, y: 0, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 3
+      positionOffset: {x: -17.558891, y: -29.63468, z: 7.7564626}
+      rotationOffset: {x: 0, y: 210, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 4
+      positionOffset: {x: 18.392006, y: 21.889708, z: 7.4135237}
+      rotationOffset: {x: 0, y: -15, z: -25.08}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+  - scooterName: NetPlayerScooter
+    slotOffsets:
+    - slot: 1
+      positionOffset: {x: -1.1179559e-13, y: -1.5871525, z: -0.00000500679}
+      rotationOffset: {x: -5, y: 0, z: 0}
+      scaleMultiplier: {x: 1.41, y: 1.41, z: 1.41}
+    - slot: 2
+      positionOffset: {x: 0.000000055879354, y: -0.4669155, z: -0.042675115}
+      rotationOffset: {x: -15, y: 0, z: 0}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 3
+      positionOffset: {x: -8.509625, y: -9.25596, z: 12.6512985}
+      rotationOffset: {x: 0, y: 6, z: 180}
+      scaleMultiplier: {x: 1, y: 1, z: 1}
+    - slot: 4
+      positionOffset: {x: 15.487793, y: 23.765903, z: 5.7004776}
+      rotationOffset: {x: 15, y: -15, z: -15}
+      scaleMultiplier: {x: 1, y: 1, z: 1}

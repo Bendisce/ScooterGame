@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d0552b3647ff845a30dfd9c781d844, type: 3}
+  m_Name: RHOC_Hovercraft_Data
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Data.ScooterData
+  scooterName: RHOC_Hovercraft
+  scooterID: rhoc_hovercraft
+  scooterPrefab: {fileID: 131810, guid: c1b563b20be0c824db792448ea7f0326, type: 3}
+  basePrice: 25000
+  baseSpeed: 18
+  baseAcceleration: 8
+  baseHandling: 6
+  baseNitro: 5
+  maxLevel: 5
+  upgradeCostPerLevel: 1500
+  speedPerLevel: 1.5
+  accelPerLevel: 1
+  handlingPerLevel: 0.5
+  nitroPerLevel: 1
+  fovBase: 60
+  fovSpeedBoost: 9
+  fovMaxSpeedRef: 27
+  cameraDistanceMultiplier: 1
+  speedLinesIntensity: 1

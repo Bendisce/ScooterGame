@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 2e2cb04077cb4254fafbe92a9a79373e
+timeCreated: 1484614893
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Prefabs/Models/RHOC_Terrain.prefab
+  uploadId: 760919

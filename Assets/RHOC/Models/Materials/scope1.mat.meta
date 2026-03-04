@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: a2370e7a9ce7f9b43bca746d3779a2ca
+timeCreated: 1439290683
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/scope1.mat
+  uploadId: 760919

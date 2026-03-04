@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: acc_cone
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: acc_Cone
+  itemName: Trafik konisi
+  description: "\u015Eapka"
+  icon: {fileID: 21300000, guid: 04911a8e9f8f44349939ac6305c5b965, type: 3}
+  itemType: 4
+  price: 7000
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 0}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 190556, guid: 33b36afb51822b442b3a3f8accf3c199, type: 3}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 0}

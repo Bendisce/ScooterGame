@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f1f1e5137eb6d4f987284276f28593, type: 3}
+  m_Name: "Wilson Lo siento!\U0001F62D the video"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Memes.MemeData
+  memeName: "Wilson Lo siento!\U0001F62D the video"
+  memeCategory: 1
+  audioClip: {fileID: 8300000, guid: e84bbf7fcb8e8b44887841d4bd1b54a3, type: 3}
+  sprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 54d776c06df49d14d87a6b35b3725c8a, type: 3}
+  sheetColumns: 5
+  sheetRows: 6
+  totalFrames: 30
+  frameRate: 10
+  loopAnimation: 1
+  displayDuration: 0
+  minScale: 0.95
+  maxScale: 1.05
+  weight: 5
+  volumeMultiplier: 1

@@ -1,0 +1,18 @@
+fileFormatVersion: 2
+guid: 8d6626c2c2032a946ba483177af6f773
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences: []
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Scripts/RHOC_Version.cs
+  uploadId: 760919

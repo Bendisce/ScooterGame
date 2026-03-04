@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d0552b3647ff845a30dfd9c781d844, type: 3}
+  m_Name: SuperMotors_8__Data
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Data.ScooterData
+  scooterName: SuperMotors_8_
+  scooterID: supermotors_8_
+  scooterPrefab: {fileID: 4696088715942611199, guid: 6e84f91a300e3cd478c5773dfe8c0aa8, type: 3}
+  basePrice: 60000
+  baseSpeed: 22
+  baseAcceleration: 10
+  baseHandling: 8
+  baseNitro: 9
+  maxLevel: 5
+  upgradeCostPerLevel: 1500
+  speedPerLevel: 2
+  accelPerLevel: 1.5
+  handlingPerLevel: 0.5
+  nitroPerLevel: 1.5
+  fovBase: 64
+  fovSpeedBoost: 17
+  fovMaxSpeedRef: 34
+  cameraDistanceMultiplier: 1.05
+  speedLinesIntensity: 1.8

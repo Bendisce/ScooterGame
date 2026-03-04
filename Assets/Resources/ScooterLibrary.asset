@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8470c579f24ed8a49b05cbc2351a9d1f, type: 3}
+  m_Name: ScooterLibrary
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Data.ScooterLibrary
+  scooters:
+  - {fileID: 11400000, guid: 5e5c5944843f15a458a505a9e2ee2807, type: 2}
+  - {fileID: 11400000, guid: aa284d4c0aa0cac44a1236c24c985bbe, type: 2}
+  - {fileID: 11400000, guid: ac4b067e2f3a88448ac2c03d3aef4bc8, type: 2}
+  - {fileID: 11400000, guid: 29ce3d69a72390640acb89e7269e3dc0, type: 2}
+  - {fileID: 11400000, guid: 179f1be428ddb204c95187b1f7b2809b, type: 2}
+  - {fileID: 11400000, guid: 65bf9f107845df5449596e1e0b779202, type: 2}

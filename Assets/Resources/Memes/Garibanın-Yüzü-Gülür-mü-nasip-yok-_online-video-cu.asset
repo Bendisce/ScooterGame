@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f1f1e5137eb6d4f987284276f28593, type: 3}
+  m_Name: "Gariban\u0131n-Y\xFCz\xFC-G\xFCl\xFCr-m\xFC-nasip-yok-_online-video-cu"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Memes.MemeData
+  memeName: "Gariban\u0131n Y\xFCz\xFC G\xFCl\xFCr m\xFC nasip yok"
+  memeCategory: 0
+  audioClip: {fileID: 8300000, guid: 7aabd658e5ee1734b98d51afa37c1dee, type: 3}
+  sprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 38e9ae0a50f1e3743858196fb10c890b, type: 3}
+  sheetColumns: 5
+  sheetRows: 7
+  totalFrames: 34
+  frameRate: 10
+  loopAnimation: 1
+  displayDuration: 0
+  minScale: 0.95
+  maxScale: 1.05
+  weight: 5
+  volumeMultiplier: 3

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: "B\xF6yle bisey olabilir mi , b\xF6yle bi\u015Fi olabilir mi ,"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: "meme_b\xF6yle_bisey_olabilir_mi_,_b\xF6yle_bi\u015Fi_olabilir_mi_,"
+  itemName: "B\xF6yle bisey olabilir mi , b\xF6yle bi\u015Fi olabilir mi , Ozan tufan
+    , )"
+  description: "Makas at\u0131nca 'B\xF6yle bisey olabilir mi , b\xF6yle bi\u015Fi
+    olabilir mi , Ozan tufan , )' meme'i ekranda belirir!"
+  icon: {fileID: 0}
+  itemType: 14
+  price: 2000
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 8300000, guid: f3679bbcf68096a42986a32adf667d14, type: 3}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 0}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 11400000, guid: a0ad6c70f143ab84e97151e0f1a2242d, type: 2}

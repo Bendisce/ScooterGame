@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d0552b3647ff845a30dfd9c781d844, type: 3}
+  m_Name: NetPlayerScooter_Data
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Data.ScooterData
+  scooterName: NetPlayerScooter
+  scooterID: netplayerscooter
+  scooterPrefab: {fileID: 9004359582254267368, guid: 0649d9b43cca13241aa4a5576d6c03e7, type: 3}
+  basePrice: 10000
+  baseSpeed: 10
+  baseAcceleration: 4
+  baseHandling: 4
+  baseNitro: 3
+  maxLevel: 5
+  upgradeCostPerLevel: 1500
+  speedPerLevel: 2
+  accelPerLevel: 1.5
+  handlingPerLevel: 0.5
+  nitroPerLevel: 1.5
+  fovBase: 59
+  fovSpeedBoost: 7
+  fovMaxSpeedRef: 18
+  cameraDistanceMultiplier: 0.92
+  speedLinesIntensity: 0.5

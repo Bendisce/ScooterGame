@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 1c020b8697416af4b9d1c77dce187862
+timeCreated: 1438893771
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/trooper1D2.mat
+  uploadId: 760919

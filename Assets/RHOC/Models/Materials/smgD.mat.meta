@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 6f3596ee70145ea45b0c5c4059bc6527
+timeCreated: 1439244319
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/smgD.mat
+  uploadId: 760919

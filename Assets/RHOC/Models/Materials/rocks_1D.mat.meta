@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 70c0aefb9362dc349b62d2de89206acf
+timeCreated: 1439212296
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/rocks_1D.mat
+  uploadId: 760919

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: 3813a5491d62c9048b4c5466b00ed841
+labels:
+- FusionPrefab
+AssetOrigin:
+  serializedVersion: 1
+  productId: 55528
+  packageName: Delivery Vehicles Pack
+  packageVersion: 1.1.5
+  assetPath: Assets/Gley/DeliveryVehiclesPack/Prefabs/Vehicle01_Vespa.prefab
+  uploadId: 741883
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

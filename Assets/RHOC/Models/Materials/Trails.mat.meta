@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 8a176455556767a4187c3ee841821599
+timeCreated: 1439916100
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/Trails.mat
+  uploadId: 760919

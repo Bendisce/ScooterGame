@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: de47977f964410f439512f1497db18f2
+timeCreated: 1440519657
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Prefabs/Mobile Controllers/RHOC_Canvas.prefab
+  uploadId: 760919

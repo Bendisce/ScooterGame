@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f1f1e5137eb6d4f987284276f28593, type: 3}
+  m_Name: "Hocam biz de birileriyiz yani Sergen Yal\xE7\u0131n (onlin"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Memes.MemeData
+  memeName: "Hocam biz de birileriyiz yani Sergen Yal\xE7\u0131n"
+  memeCategory: 0
+  audioClip: {fileID: 8300000, guid: a4e380c6429fb8a44bfea6489cf3678a, type: 3}
+  sprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 6769ab3e7d060614aa3330164c9dcaa4, type: 3}
+  sheetColumns: 5
+  sheetRows: 6
+  totalFrames: 30
+  frameRate: 10
+  loopAnimation: 1
+  displayDuration: 0
+  minScale: 0.95
+  maxScale: 1.05
+  weight: 5
+  volumeMultiplier: 0.76

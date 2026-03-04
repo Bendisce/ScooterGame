@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: And his name is John Cena meme sound
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: meme_and_his_name_is_john_cena_meme_sound
+  itemName: And his name is John Cena meme sound
+  description: "Makas at\u0131nca 'And his name is John Cena meme sound' meme'i ekranda
+    belirir!"
+  icon: {fileID: 0}
+  itemType: 14
+  price: 150
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 8300000, guid: b39f6324f15baeb4487e82def2a17a28, type: 3}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 0}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 11400000, guid: 8b17da328d3c9ad49b9b68f4db5861ab, type: 2}
+  memeCategory: 1

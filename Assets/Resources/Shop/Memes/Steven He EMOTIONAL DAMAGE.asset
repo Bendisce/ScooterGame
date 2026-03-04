@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5344f0a3f2b6df44fa93b6b98e408f4b, type: 3}
+  m_Name: Steven He EMOTIONAL DAMAGE
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Shop.ShopItemData
+  itemId: meme_steven_he_emotional_damage
+  itemName: Steven He EMOTIONAL DAMAGE
+  description: "Makas at\u0131nca 'Steven He EMOTIONAL DAMAGE' meme'i ekranda belirir!"
+  icon: {fileID: 0}
+  itemType: 14
+  price: 150
+  isDefaultUnlocked: 0
+  audioClip: {fileID: 8300000, guid: 93273e69bd39a1547b6fc1d848d26502, type: 3}
+  audioResourcePath: 
+  powerUpValue: 1
+  usageCount: 1
+  accessoryPrefab: {fileID: 0}
+  attachPointName: 
+  positionOffset: {x: 0, y: 0, z: 0}
+  rotationOffset: {x: 0, y: 0, z: 0}
+  scaleMultiplier: {x: 1, y: 1, z: 1}
+  memeData: {fileID: 11400000, guid: 7e1935322b3e07a4fbb5ad331fb50108, type: 2}
+  memeCategory: 1

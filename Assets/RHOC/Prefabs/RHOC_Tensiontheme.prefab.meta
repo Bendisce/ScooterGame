@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: ac2e9897fdf0d254e89e54b83a398609
+timeCreated: 1440645216
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Prefabs/RHOC_Tensiontheme.prefab
+  uploadId: 760919

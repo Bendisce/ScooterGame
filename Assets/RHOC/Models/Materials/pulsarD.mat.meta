@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: fcd89d8a1069001498b471b14d656959
+timeCreated: 1438893771
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Models/Materials/pulsarD.mat
+  uploadId: 760919

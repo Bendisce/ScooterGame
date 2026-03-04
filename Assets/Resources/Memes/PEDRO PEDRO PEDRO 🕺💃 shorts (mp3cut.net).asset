@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f1f1e5137eb6d4f987284276f28593, type: 3}
+  m_Name: "PEDRO PEDRO PEDRO \U0001F57A\U0001F483 shorts (mp3cut.net)"
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Memes.MemeData
+  memeName: "PEDRO PEDRO PEDRO \U0001F57A\U0001F483 shorts (mp3cut.net)"
+  memeCategory: 1
+  audioClip: {fileID: 8300000, guid: 0f7376d71494f7949ab3cfd42e400bdf, type: 3}
+  sprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: e47d169f033703f4db806e76b4d5c767, type: 3}
+  sheetColumns: 5
+  sheetRows: 6
+  totalFrames: 30
+  frameRate: 10
+  loopAnimation: 1
+  displayDuration: 0
+  minScale: 0.95
+  maxScale: 1.05
+  weight: 5
+  volumeMultiplier: 1

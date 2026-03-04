@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15d0552b3647ff845a30dfd9c781d844, type: 3}
+  m_Name: C125 - MM_Data
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Data.ScooterData
+  scooterName: C125 - MM
+  scooterID: c125_-_mm
+  scooterPrefab: {fileID: 2198236148893643018, guid: 2ae9caeb76fe54eba8543020027508ce, type: 3}
+  basePrice: 15000
+  baseSpeed: 16
+  baseAcceleration: 7
+  baseHandling: 6
+  baseNitro: 6
+  maxLevel: 5
+  upgradeCostPerLevel: 1500
+  speedPerLevel: 2
+  accelPerLevel: 1.5
+  handlingPerLevel: 0.5
+  nitroPerLevel: 1.5
+  fovBase: 61
+  fovSpeedBoost: 10
+  fovMaxSpeedRef: 26
+  cameraDistanceMultiplier: 0.97
+  speedLinesIntensity: 1

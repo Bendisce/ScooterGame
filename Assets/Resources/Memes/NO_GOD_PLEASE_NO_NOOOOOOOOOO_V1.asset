@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 00f1f1e5137eb6d4f987284276f28593, type: 3}
+  m_Name: NO_GOD_PLEASE_NO_NOOOOOOOOOO_V1
+  m_EditorClassIdentifier: Assembly-CSharp::ScooterGame.Memes.MemeData
+  memeName: NO GOD PLEASE NO NOOOOOOOOOO V1
+  memeCategory: 1
+  audioClip: {fileID: 8300000, guid: e9ce5c1ecb077ff47b93d6ad231ac180, type: 3}
+  sprite: {fileID: 0}
+  spriteSheet: {fileID: 2800000, guid: 084f8c822f4cc67459707e040d4e169f, type: 3}
+  sheetColumns: 5
+  sheetRows: 4
+  totalFrames: 20
+  frameRate: 10
+  loopAnimation: 1
+  displayDuration: 0
+  minScale: 0.95
+  maxScale: 1.05
+  weight: 5
+  volumeMultiplier: 1

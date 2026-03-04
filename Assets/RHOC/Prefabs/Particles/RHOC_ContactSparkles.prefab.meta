@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 863b5201aede3aa438ac7d962625d663
+timeCreated: 1435340397
+licenseType: Store
+NativeFormatImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Prefabs/Particles/RHOC_ContactSparkles.prefab
+  uploadId: 760919

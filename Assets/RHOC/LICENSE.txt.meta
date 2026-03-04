@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: efc79e5ff9b5ba8418df35613f2f35c8
+timeCreated: 1440687598
+licenseType: Store
+TextScriptImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/LICENSE.txt
+  uploadId: 760919

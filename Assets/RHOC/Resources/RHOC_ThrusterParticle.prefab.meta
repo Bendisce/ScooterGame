@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: d22debf9b1be3a1469889dbb50ca8664
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Resources/RHOC_ThrusterParticle.prefab
+  uploadId: 760919

@@ -1,0 +1,15 @@
+fileFormatVersion: 2
+guid: 72e37ddb564ad8a44bff7a95b0361550
+timeCreated: 1440520209
+licenseType: Store
+DefaultImporter:
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 44792
+  packageName: Realistic Hovercraft Controller
+  packageVersion: 3.1
+  assetPath: Assets/RHOC/Scenes/Demo Scene.unity
+  uploadId: 760919
